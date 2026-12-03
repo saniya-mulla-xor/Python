@@ -9,7 +9,7 @@ class Book:
         return f"'{self.title}' by {self.author} ({self.pages} pages)"
 
     def read(self, count):
-        self.current_page = min(self.current_page + count, self.pages)
+        self.current_page = min(self.current_page + count, self.pages - 1)
 
     def progress(self):
         return round(self.current_page / self.pages * 100, 1)
