@@ -4,7 +4,7 @@ def bubble_sort(items):
 
     for end in range(len(result) - 1, 0, -1):
         swapped = False
-        for index in range(end):
+        for index in range(end - 1):
             if result[index] > result[index + 1]:
                 result[index], result[index + 1] = result[index + 1], result[index]
                 swaps += 1
