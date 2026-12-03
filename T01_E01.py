@@ -13,7 +13,7 @@ def list_stats(nums):
         "max": max(nums),
         "min": min(nums),
         "total": sum(nums),
-        "average": sum(nums) / len(nums),
+        "average": sum(nums) // len(nums),
         "descending": sorted(nums, reverse=True),
         "every_second": nums[::2],
     }
